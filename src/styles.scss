@@ -1,1 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+.center-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Global styles for all Angular Material raised buttons */
+.mat-raised-button {
+  border-radius: 0.5rem;       /* Rounded corners */
+  min-width: 6rem;             /* Minimum width */
+  width: 100%;                 /* Full width if needed */
+  padding: 0.5rem 1rem;        /* Top/Bottom & Left/Right padding */
+  font-weight: 500;            /* Medium font weight */
+  display: flex;               /* Center content */
+  align-items: center;         /* Vertical centering */
+  justify-content: center;     /* Horizontal centering */
+  cursor: pointer;             /* Pointer on hover */
+  transition: background 0.3s; /* Smooth hover effect */
+}
+
+/* Optional: hover effect */
+.mat-raised-button:hover {
+  background-color: #1976d2;   /* Change color on hover */
+  color: white;
+}

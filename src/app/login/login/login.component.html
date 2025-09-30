@@ -1,0 +1,46 @@
+<div class="background-img">
+  <div class="card login-card">
+    <!-- Logo -->
+   <div class="p-6 pb-0 flex flex-col items-center justify-center">
+         <div class="center-flex">
+          <img class="w-16 logo" src="assets/Img/TWJ-logo.png">
+        </div> 
+    </div>
+
+    <!-- Title -->
+    <div style="margin-bottom:15px">
+      <h2 class="center-flex title">Welcome back</h2>
+      <h4 class="center-flex subtitle">Sign in with your credentials below.</h4>
+    </div>
+
+    <!-- Form -->
+    <form [formGroup]="form" class="flex flex-col gap-4">
+      <mat-form-field appearance="outline" class="space">
+        <mat-label>User Name</mat-label>
+        <input matInput formControlName="username" required>
+        <mat-error *ngIf="form.get('username').hasError('required')">
+          We need a username to log you in
+        </mat-error>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="space">
+        <mat-label>Password</mat-label>
+        <input [type]="inputType" matInput formControlName="password" required>
+        <button mat-icon-button matSuffix (click)="toggleVisibility()" type="button">
+          <mat-icon *ngIf="visible">visibility</mat-icon>
+          <mat-icon *ngIf="!visible">visibility_off</mat-icon>
+        </button>
+        <!-- <mat-hint>Click the eye to toggle visibility</mat-hint> -->
+        <mat-error *ngIf="form.get('password').hasError('required')">
+          We need a password to log you in
+        </mat-error>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" class="login-btn space" (click)="login()">
+        SIGN IN
+      </button>
+       <!-- <button (click)="login()" color="primary" mat-raised-button type="button">
+          SIGN IN
+        </button> -->
+    </form>
+  </div>
+</div>
