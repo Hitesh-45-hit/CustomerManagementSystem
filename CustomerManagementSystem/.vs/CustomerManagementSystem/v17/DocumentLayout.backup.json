@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|d:\\customermanagementsystem\\customermanagementsystem\\customermanagementsystem\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|solutionrelative:customermanagementsystem\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|d:\\customermanagementsystem\\customermanagementsystem\\customermanagementsystem\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|solutionrelative:customermanagementsystem\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.infrastructue\\area\\login\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|solutionrelative:cusyomermanagementsystem.infrastructue\\area\\login\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|d:\\customermanagementsystem\\customermanagementsystem\\customermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|solutionrelative:customermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B61F4E-A1DE-4D5E-B0C5-53E4899AD3F7}|CusyomerManagementSystem.Core\\CusyomerManagementSystem.Core.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.core\\area\\login\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B61F4E-A1DE-4D5E-B0C5-53E4899AD3F7}|CusyomerManagementSystem.Core\\CusyomerManagementSystem.Core.csproj|solutionrelative:cusyomermanagementsystem.core\\area\\login\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|d:\\customermanagementsystem\\customermanagementsystem\\customermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|solutionrelative:customermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.infrastructue\\db\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|solutionrelative:cusyomermanagementsystem.infrastructue\\db\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|d:\\customermanagementsystem\\customermanagementsystem\\customermanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{069A25AA-94C8-4217-92F8-884EFBF4CA39}|CustomerManagementSystem\\CustomerManagementSystem.csproj|solutionrelative:customermanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.infrastructue\\migrations\\20250812055106_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|solutionrelative:cusyomermanagementsystem.infrastructue\\migrations\\20250812055106_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.infrastructue\\cusyomermanagementsystem.infrastructue.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|solutionrelative:cusyomermanagementsystem.infrastructue\\cusyomermanagementsystem.infrastructue.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B61F4E-A1DE-4D5E-B0C5-53E4899AD3F7}|CusyomerManagementSystem.Core\\CusyomerManagementSystem.Core.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.core\\model\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B61F4E-A1DE-4D5E-B0C5-53E4899AD3F7}|CusyomerManagementSystem.Core\\CusyomerManagementSystem.Core.csproj|solutionrelative:cusyomermanagementsystem.core\\model\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|d:\\customermanagementsystem\\customermanagementsystem\\cusyomermanagementsystem.infrastructue\\migrations\\20250812055106_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE0E62B-04D3-4BC8-8131-0215473B02A3}|CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj|solutionrelative:cusyomermanagementsystem.infrastructue\\migrations\\20250812055106_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IloginInterface.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Core\\Area\\Login\\IloginInterface.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Core\\Area\\Login\\IloginInterface.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Core\\Area\\Login\\IloginInterface.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Core\\Area\\Login\\IloginInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:48:10.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250812055106_initialMigration.Designer.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.Designer.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.Designer.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.Designer.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.Designer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIA9wCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:51:34.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250812055106_initialMigration.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Infrastructue\\Migrations\\20250812055106_initialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:51:06.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "CustomerManagementSystem\\appsettings.json",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\appsettings.json",
+              "RelativeToolTip": "CustomerManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T05:50:01.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerDTO.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Core\\Model\\CustomerDTO.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Core\\Model\\CustomerDTO.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Core\\Model\\CustomerDTO.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Core\\Model\\CustomerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:10:32.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Mapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "CustomerManagementSystem\\Mapper\\MappingProfile.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Mapper\\MappingProfile.cs",
+              "RelativeToolTip": "CustomerManagementSystem\\Mapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:04:05.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "CustomerManagementSystem\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "CustomerManagementSystem\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:57:22.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Area\\Login\\LoginService.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Infrastructue\\Area\\Login\\LoginService.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Area\\Login\\LoginService.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Infrastructue\\Area\\Login\\LoginService.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:54:48.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Db\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Infrastructue\\Db\\AppDbContext.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\Db\\AppDbContext.cs",
+              "RelativeToolTip": "CusyomerManagementSystem.Infrastructue\\Db\\AppDbContext.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAIwA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:53:54.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CusyomerManagementSystem.Infrastructue.csproj",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj",
+              "RelativeDocumentMoniker": "CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj",
+              "RelativeToolTip": "CusyomerManagementSystem.Infrastructue\\CusyomerManagementSystem.Infrastructue.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T12:52:45.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerManagementSystem\\Program.cs",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Program.cs",
+              "RelativeToolTip": "CustomerManagementSystem\\Program.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAFMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T06:30:17.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CustomerManagementSystem\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\CustomerManagementSystem\\CustomerManagementSystem\\CustomerManagementSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CustomerManagementSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T06:30:19.38Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 173,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
